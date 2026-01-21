@@ -1,4 +1,4 @@
-const API_KEY = process.env.API_KEY;
+const API_KEY = "9f904534119441d492e200643261701";
 const CITY = 'Tampere';
 const REFRESH_INTERVAL = 600000;
 
